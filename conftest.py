@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 @pytest.fixture
 def page():
     playwright = sync_playwright().start()
-    browser = playwright.chromium.launch(headless=False , channel="chrome")
+    browser = playwright.chromium.launch(headless=True)
     page = browser.new_page()
     yield page
     page.wait_for_timeout(3000)
