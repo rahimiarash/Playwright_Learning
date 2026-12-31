@@ -1,0 +1,8 @@
+venv/
+.venv/
+--pycache--/
+*.py[cod]
+.pytest_cache/
+.idea/
+test-results/
+playwright-report/
